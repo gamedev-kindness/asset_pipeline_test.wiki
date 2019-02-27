@@ -17,10 +17,15 @@ Sets name of sequence. If current sequence contains subsequences, their names ar
 ### Second part: **seqence part**
 
 Names can be:
+
 **start** - Starting animation - plays when sequence starts. Required.
+
 **end** - Ending animation. Supposed to be played when sequence ends. Should recover character state.
+
 **loop** - If exists, it is main part animation which plays when **start** sequence finishes.
+
 **random** - If exists, this sequence is played randomly *TBD*
+
 **oneshot** - If exists, this sequence is played once then returned to **loop** *TBD*
 
 Other names for second part set "oneshot" sequence which plays once and then returns to **loop**.
