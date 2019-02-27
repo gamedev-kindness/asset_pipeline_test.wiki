@@ -6,6 +6,8 @@ Whole animation set of the sequence is put into single .blend file.
 
 All animation names should be named according to the following. The importer script should create
 special AnimationStatemachine which can be loaded into per-character state machine.
+By **action** I call complex animation sequences involving several animations played at the same time
+and concerning multiple entities. Single animations are currently handled in different way.
 
 ## Animation names:
 
