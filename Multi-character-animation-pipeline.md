@@ -2,12 +2,16 @@
 
 This document should be updated when animation format is changed.
 
-Whole animation set of the sequence is put into single .blend file.
+Whole animation set of the sequence is put into single .blend file. All animations are exported to .escn files.
+Each such file is getting attached importer script, which handles saving animations to files, creating AnimationTree resources and creating .json files to find animations.
 
 All animation names should be named according to the following. The importer script should create
 special AnimationStatemachine which can be loaded into per-character state machine.
 By **action** I call complex animation sequences involving several animations played at the same time
 and concerning multiple entities. Single animations are currently handled in different way.
+
+Each animation as part of action sequence is put into BlendTree with ability to control playback speed of animation.
+This entity can be edited after generation for something else to be added.
 
 ## Animation names:
 
@@ -59,3 +63,5 @@ This file is to be edited using GraphNode based editor to have it easier to do i
 
 * AI does have interface to action configuration file to be able to play the action, handling all the conditions necessary using behavior tree. Special BT nodes to check conditions and play actions are to be implemented. GraphNode BT editor should be implemented. TBD.
 
+# TBD:
+* Best way to mix-in randomization and breathing into actions? Special symbol?
